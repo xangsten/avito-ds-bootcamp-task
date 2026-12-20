@@ -1,0 +1,17 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+data/
+runs/
+outputs/
+inputs/
+folds/
+reranker/
+test-logits/
+*.csv
+*.zip
+*.tar.gz
+*.npz
+*.safetensors
+*.bin
+*.cbm

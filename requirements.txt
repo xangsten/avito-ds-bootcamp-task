@@ -1,0 +1,10 @@
+torch>=2.6,<3
+transformers==5.22.2
+tokenizers==0.23.1
+safetensors==0.8.0
+numpy==2.5.3
+scikit-learn==1.9.0
+catboost==1.2.10
+number-parser==0.3.2
+price-parser==0.5.1
+words2numsrus==0.1.0
